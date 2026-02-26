@@ -12,7 +12,7 @@ if __name__ == '__main__':
     # FOLDERS "folder 1" "folder 2"
     # url = 'https://terabox.app/s/1gw0-4rjjtDd6czxCA7aqOA'
 
-    # url = input('Enter TeraBox share link: ')
+    url = input('Enter TeraBox share link: ')
     short_url = get_short_url(url)
     pwd = ''
 
